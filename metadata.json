@@ -1,0 +1,6 @@
+{
+  "name": "Guía Turística de Torre del Mar",
+  "description": "Mapa interactivo y guía turística de Torre del Mar, Málaga con establecimientos locales, restaurantes y servicios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
